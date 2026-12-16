@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rows": 547425,
+    "frauds": 43791,
+    "status": "SYNTHETIC (QR-Sim DZ)"
+  },
+  "split": {
+    "train": "days 0-62",
+    "validation": "days 63-80",
+    "test": "days 81-89"
+  },
+  "thresholds_recomputed_from_validation": {
+    "review_from": 0.02057332545518875,
+    "block_from": 0.467366486787796
+  },
+  "scorer_parity_vs_xgboost": {
+    "sample": 500,
+    "max_abs_score_difference": 1.898354201612662e-07
+  },
+  "metrics": {
+    "validation": {
+      "precision": 0.9784833682251687,
+      "recall": 0.9525588768115942,
+      "f1": 0.9653471026965003,
+      "AP": 0.974513592717738,
+      "ROC_AUC": 0.9894754382684828,
+      "accuracy": 0.9944904083847957
+    },
+    "test_fraud_rate_as_generated": {
+      "precision": 0.962989156058463,
+      "recall": 0.9589201877934272,
+      "f1": 0.9609503646200894,
+      "AP": 0.9756452981915116,
+      "ROC_AUC": 0.9890826462358058,
+      "accuracy": 0.9939117199391172
+    },
+    "test_fraud_rate_0.5pct_realistic": {
+      "precision": 0.6070917317861096,
+      "recall": 0.9588932806324112,
+      "f1": 0.7434691623974773,
+      "AP": 0.9587010092172289,
+      "ROC_AUC": 0.9895233408050893,
+      "accuracy": 0.9966867231414774
+    }
+  },
+  "c1_decisions_test": [
+    {
+      "window": "test (days 81-89)",
+      "decision": "APPROVE",
+      "payments": 47798,
+      "share_of_payments": 0.8765289468375786,
+      "fraud": 125,
+      "legitimate": 47673,
+      "precision": 0.0026151721829365247
+    },
+    {
+      "window": "test (days 81-89)",
+      "decision": "REVIEW",
+      "payments": 2491,
+      "share_of_payments": 0.045680438649575474,
+      "fraud": 50,
+      "legitimate": 2441,
+      "precision": 0.02007226013649137
+    },
+    {
+      "window": "test (days 81-89)",
+      "decision": "BLOCK",
+      "payments": 4242,
+      "share_of_payments": 0.0777906145128459,
+      "fraud": 4085,
+      "legitimate": 157,
+      "precision": 0.962989156058463
+    },
+    {
+      "window": "test (days 81-89)",
+      "decision": "FLAGGED (REVIEW+BLOCK)",
+      "payments": 6733,
+      "share_of_payments": 0.12347105316242138,
+      "fraud": 4135,
+      "legitimate": 2598,
+      "precision": 0.6141393138274172
+    },
+    {
+      "window": "test (days 81-89)",
+      "decision": "MISSED FRAUD (APPROVE, fraud)",
+      "payments": 125,
+      "share_of_payments": 0.029342723004694836,
+      "fraud": 125,
+      "legitimate": 0,
+      "precision": 0.0
+    }
+  ],
+  "c1_decisions_validation": [
+    {
+      "window": "validation (days 63-80)",
+      "decision": "APPROVE",
+      "payments": 98664,
+      "share_of_payments": 0.8999972634478732,
+      "fraud": 300,
+      "legitimate": 98364,
+      "precision": 0.0030406227195329603
+    },
+    {
+      "window": "validation (days 63-80)",
+      "decision": "REVIEW",
+      "payments": 2365,
+      "share_of_payments": 0.021573152599268428,
+      "fraud": 119,
+      "legitimate": 2246,
+      "precision": 0.050317124735729385
+    },
+    {
+      "window": "validation (days 63-80)",
+      "decision": "BLOCK",
+      "payments": 8598,
+      "share_of_payments": 0.07842958395285833,
+      "fraud": 8413,
+      "legitimate": 185,
+      "precision": 0.9784833682251687
+    },
+    {
+      "window": "validation (days 63-80)",
+      "decision": "FLAGGED (REVIEW+BLOCK)",
+      "payments": 10963,
+      "share_of_payments": 0.10000273655212676,
+      "fraud": 8532,
+      "legitimate": 2431,
+      "precision": 0.7782541275198395
+    },
+    {
+      "window": "validation (days 63-80)",
+      "decision": "MISSED FRAUD (APPROVE, fraud)",
+      "payments": 300,
+      "share_of_payments": 0.033967391304347824,
+      "fraud": 300,
+      "legitimate": 0,
+      "precision": 0.0
+    }
+  ],
+  "simulated_dispositions_test": {
+    "simulated": true,
+    "analyst_accuracy_assumed": 0.9,
+    "flagged_for_review_or_block": 6733,
+    "analyst_marks_fraud": 3948,
+    "of_which_truly_fraud": 3701,
+    "analyst_marks_legitimate": 2785,
+    "of_which_truly_legitimate": 2351,
+    "note": "Simulated outcomes from known labels. Not real analyst work. A flag is not a confirmed fraud."
+  },
+  "runtime_seconds": 8.0
+}

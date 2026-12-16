@@ -1,0 +1,6 @@
+# Only for reproducing training and evaluation (Python 3.13 was used to reproduce the shipped model).
+scikit-learn==1.6.1
+numpy==2.5.5
+pandas>=2.0
+joblib>=1.4
+matplotlib>=3.9

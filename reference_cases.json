@@ -1,0 +1,202 @@
+[
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 850,
+   "oldbalanceOrg": 45000,
+   "oldbalanceDest": 0
+  },
+  "score": 0.00023226480053201187,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "CASH_OUT",
+   "amount": 10000,
+   "oldbalanceOrg": 60000,
+   "oldbalanceDest": 300000
+  },
+  "score": 1.2420078020664168e-05,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "TRANSFER",
+   "amount": 95000,
+   "oldbalanceOrg": 100000,
+   "oldbalanceDest": 0
+  },
+  "score": 0.997188407224749,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 7500,
+   "oldbalanceOrg": 120000,
+   "oldbalanceDest": 0
+  },
+  "score": 0.06530301860078562,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 1873.26,
+   "oldbalanceOrg": 64453.94,
+   "oldbalanceDest": 0.0
+  },
+  "score": 0.0006571943528584409,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "TRANSFER",
+   "amount": 19064.35,
+   "oldbalanceOrg": 46794.42,
+   "oldbalanceDest": 0.0
+  },
+  "score": 0.9759633522478872,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "CASH_OUT",
+   "amount": 55242.64,
+   "oldbalanceOrg": 68800.43,
+   "oldbalanceDest": 81503.53
+  },
+  "score": 0.04773004937339437,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "CASH_OUT",
+   "amount": 569318.77,
+   "oldbalanceOrg": 637400.94,
+   "oldbalanceDest": 134480.45
+  },
+  "score": 0.8721519450714554,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 9247.63,
+   "oldbalanceOrg": 9247.63,
+   "oldbalanceDest": 86.57
+  },
+  "score": 0.830483100945199,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "CASH_OUT",
+   "amount": 110969.25,
+   "oldbalanceOrg": 155799.78,
+   "oldbalanceDest": 229013.87
+  },
+  "score": 0.6969022077175563,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "TRANSFER",
+   "amount": 254128.66,
+   "oldbalanceOrg": 258841.67,
+   "oldbalanceDest": 0.0
+  },
+  "score": 0.997188407224749,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 5718.28,
+   "oldbalanceOrg": 66075.91,
+   "oldbalanceDest": 0.0
+  },
+  "score": 0.0052636707092126,
+  "decision": "REVIEW"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 2066.7,
+   "oldbalanceOrg": 28011.89,
+   "oldbalanceDest": 0.0
+  },
+  "score": 0.00013768067384431175,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 926.41,
+   "oldbalanceOrg": 50247.52,
+   "oldbalanceDest": 0.0
+  },
+  "score": 0.0006571943528584409,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 375.71,
+   "oldbalanceOrg": 11045.25,
+   "oldbalanceDest": 0.0
+  },
+  "score": 1.0295155854904807e-05,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "TRANSFER",
+   "amount": 2538.57,
+   "oldbalanceOrg": 59671.6,
+   "oldbalanceDest": 5359.9
+  },
+  "score": 1.2420078020664168e-05,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "DEBIT",
+   "amount": 566.9,
+   "oldbalanceOrg": 101019.0,
+   "oldbalanceDest": 0.0
+  },
+  "score": 1.7625188100857337e-05,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 859.85,
+   "oldbalanceOrg": 82854.18,
+   "oldbalanceDest": 0.0
+  },
+  "score": 0.0001787580979440024,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "PAYMENT",
+   "amount": 100.0,
+   "oldbalanceOrg": 24070.72,
+   "oldbalanceDest": 0.0
+  },
+  "score": 1.0232280085724382e-05,
+  "decision": "APPROVE"
+ },
+ {
+  "tx": {
+   "type": "TRANSFER",
+   "amount": 814.85,
+   "oldbalanceOrg": 235429.29,
+   "oldbalanceDest": 23201.29
+  },
+  "score": 1.331387388416191e-05,
+  "decision": "APPROVE"
+ }
+]

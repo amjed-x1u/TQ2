@@ -1,0 +1,15 @@
+# Runtime (Flask API, Streamlit platform, QR integrity layer). scikit-learn is NOT needed to run the app.
+flask>=3.0
+waitress>=3.0
+# Pinned: the styles in ui/theme.py target the page structure of this exact Streamlit version. A changed
+# requirements file also makes Streamlit Community Cloud rebuild its environment instead of reusing an old one.
+streamlit==1.68.0
+pandas>=2.0
+# Claude engine for the decision agent, the assistant and the scam note (optional at run time: without a
+# key they fall back to the built-in rules). Without the package they always fall back, even with a key.
+anthropic>=2.21
+pytest>=8.0
+# QR layer: generation (qrcode + Pillow), decoding (zxing-cpp, no native zbar DLL), Ed25519 (cryptography)
+qrcode[pil]>=7.4
+zxing-cpp>=2.2
+cryptography>=43

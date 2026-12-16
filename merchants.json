@@ -1,0 +1,110 @@
+{
+  "registry_version": 1,
+  "notice": "FICTIONAL demonstration merchants for the TQ2 prototype. They are not real registered businesses and their account identifiers are not real bank accounts. Public keys are provisioned locally on first use; private keys are never stored in this file or in the release package.",
+  "merchants": [
+    {
+      "merchant_id": "MER-DZ-0001",
+      "display_name": "Épicerie Démo Alger (fictive)",
+      "recipient_account": "DEMO-ACC-0001",
+      "status": "active",
+      "metadata": {
+        "city": "Alger",
+        "category": "grocery",
+        "fictional": true
+      },
+      "keys": [
+        {
+          "kid": "demo-k1",
+          "alg": "Ed25519",
+          "public_key": "wAuAau7EM6TkyLiCprxuix-7UA6WeKzajq3rkJDkQJY",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "merchant_id": "MER-DZ-0002",
+      "display_name": "Café Démo Oran (fictif)",
+      "recipient_account": "DEMO-ACC-0002",
+      "status": "active",
+      "metadata": {
+        "city": "Oran",
+        "category": "food_service",
+        "fictional": true
+      },
+      "keys": [
+        {
+          "kid": "demo-k1",
+          "alg": "Ed25519",
+          "public_key": "85p28dkrn6TcIpbvQN7KucUvzqYG0vmGepA_iD2s8Hk",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "merchant_id": "MER-DZ-0003",
+      "display_name": "Pharmacie Démo Constantine (fictive)",
+      "recipient_account": "DEMO-ACC-0003",
+      "status": "inactive",
+      "metadata": {
+        "city": "Constantine",
+        "category": "pharmacy",
+        "fictional": true,
+        "note": "Demonstrates an inactive registration"
+      },
+      "keys": [
+        {
+          "kid": "demo-k1",
+          "alg": "Ed25519",
+          "public_key": "AaqVaYLmglwe57dWZOWyPgwih8H0rYRHRlzkOQQ8wkM",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "merchant_id": "MER-DZ-0004",
+      "display_name": "Librairie Démo Annaba (fictive)",
+      "recipient_account": "DEMO-ACC-0004",
+      "status": "revoked",
+      "metadata": {
+        "city": "Annaba",
+        "category": "books",
+        "fictional": true,
+        "note": "Demonstrates a revoked registration"
+      },
+      "keys": [
+        {
+          "kid": "demo-k1",
+          "alg": "Ed25519",
+          "public_key": "HJyKMo-Y-We2EHP5KdLobwMbNr6iePcHeMUXgvn_8xM",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "merchant_id": "MER-DZ-0005",
+      "display_name": "Boutique Démo Tlemcen (fictive)",
+      "recipient_account": "DEMO-ACC-0005",
+      "status": "active",
+      "metadata": {
+        "city": "Tlemcen",
+        "category": "retail",
+        "fictional": true,
+        "note": "Demonstrates a revoked signing key"
+      },
+      "keys": [
+        {
+          "kid": "demo-k1",
+          "alg": "Ed25519",
+          "public_key": "Z9IQWj8-amQa5gttGAP2h8adtAvq_HWaF9HrbmZjHRg",
+          "status": "revoked"
+        },
+        {
+          "kid": "demo-k2",
+          "alg": "Ed25519",
+          "public_key": "5m394yvOKpJ7dD3jwRaLOWWSKXd7UHX42AYtjy57n2E",
+          "status": "active"
+        }
+      ]
+    }
+  ]
+}
